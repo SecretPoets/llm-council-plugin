@@ -1,0 +1,11 @@
+{
+  "name": "llm-council",
+  "description": "Run any decision through 5 AI advisors who debate, peer-review each other anonymously, and return a synthesised verdict. Based on Karpathy's LLM Council.",
+  "version": "1.0.0",
+  "author": {
+    "name": "tenfoldmarc",
+    "url": "https://github.com/tenfoldmarc/llm-council-skill"
+  },
+  "homepage": "https://github.com/tenfoldmarc/llm-council-skill",
+  "license": "MIT"
+}

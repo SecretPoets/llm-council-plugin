@@ -1,0 +1,17 @@
+{
+  "name": "council-marketplace",
+  "owner": {
+    "name": "SecretPoets"
+  },
+  "metadata": {
+    "description": "LLM Council plugin marketplace.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "llm-council",
+      "source": "./llm-council",
+      "description": "Run any decision through 5 AI advisors who debate, peer-review each other anonymously, and return a synthesised verdict. Based on Karpathy's LLM Council."
+    }
+  ]
+}
